@@ -1,4 +1,4 @@
-# Context.dev for n8n
+# [![Context.dev n8n Node](https://raw.githubusercontent.com/context-dot-dev/n8n-integration/main/docs/assets/context-dev-n8n.png)](https://www.context.dev/)
 
 Use the public [Context.dev API](https://context.dev) in n8n workflows to search and scrape the live web, extract structured data, monitor websites, process batches, find company news, parse documents, and enrich brand or person data.
 
